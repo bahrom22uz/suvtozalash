@@ -1,14 +1,18 @@
-# Welcome to your Lovable project
+# Suvtozalash
+
+qara buni yaxshilab oqib 3d modellar va animatsiya orqali bu jihoz  qanday  tayorlanishini harakatli animatsiyalar biulan korsat 3d modellarni bilan har bir detalni bir biriga birikishini ham korsat har bir detal qoshilib birikish jarayonlari va oxirida model hosil bolganini korsat zamonaviy bolsin
 
 This project was built with [Lovable](https://lovable.dev).
 
+**Live app**: https://suvtozalash.lovable.app
+
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/6b393108-49b4-4726-82a1-73503d6f923a).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +24,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
