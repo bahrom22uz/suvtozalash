@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## 3D evaporator animation
+- The scene lives in src/components/evaporator; all motion is driven by one clock ref and the stage table in timeline.ts (why: one stepper keeps stages in sync and easy to retime).
+- `/?t=<seconds>` deep-links into the timeline for checks (why: sandbox renders slowly).
